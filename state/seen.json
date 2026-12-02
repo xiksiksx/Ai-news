@@ -11,6 +11,10 @@
   "sent_at": "2026-11-13T14:57:03.058598+00:00",
   "title": "show hn agentrun  opensource selfimproving managed agents"
  },
+ "https://huggingface.co/blog/allenai/dr-tulu2": {
+  "sent_at": "2026-12-02T03:39:37.482037+00:00",
+  "title": "introducing dr tulu 2 an open deep research agent trained in diverse simulated environments"
+ },
  "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
   "sent_at": "2026-11-26T17:21:37.263993+00:00",
   "title": "where scientists draw the line on ai agents"
@@ -98,6 +102,10 @@
  "https://ricapar.net/ClawDOS": {
   "sent_at": "2026-11-21T14:57:15.051364+00:00",
   "title": "clawdos  an ai coding agent for dos"
+ },
+ "https://simonwillison.net/2026/Dec/1/ty": {
+  "sent_at": "2026-12-02T03:39:37.482037+00:00",
+  "title": "ty 10"
  },
  "https://simonwillison.net/2026/Nov/11/aws-emulator": {
   "sent_at": "2026-11-12T17:04:50.349671+00:00",
