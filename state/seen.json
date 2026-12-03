@@ -15,6 +15,10 @@
   "sent_at": "2026-12-02T03:39:37.482037+00:00",
   "title": "introducing dr tulu 2 an open deep research agent trained in diverse simulated environments"
  },
+ "https://huggingface.co/blog/allenai/molmoweb2": {
+  "sent_at": "2026-12-03T08:20:11.345927+00:00",
+  "title": "introducing molmoweb 2 advancing open visual web agents with reinforcement learning"
+ },
  "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
   "sent_at": "2026-11-26T17:21:37.263993+00:00",
   "title": "where scientists draw the line on ai agents"
@@ -51,6 +55,10 @@
   "sent_at": "2026-11-20T15:46:45.618774+00:00",
   "title": "scaling linears gtm to 100m arr  cristina cordova coo"
  },
+ "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant": {
+  "sent_at": "2026-12-03T08:20:11.345927+00:00",
+  "title": "why llms may get the scientific method before they get biology  sri kosuri octant"
+ },
  "https://lennysnewsletter.com/p/community-wisdom-handling-context": {
   "sent_at": "2026-11-22T14:55:31.035847+00:00",
   "title": "community wisdom handling context switching with multiple agents giving feedback on aigenerated designs getting ai to write less like ai why pms dont share what theyre really working on"
@@ -78,6 +86,10 @@
  "https://news.ycombinator.com/item?id=50634426": {
   "sent_at": "2026-11-25T17:39:13.211140+00:00",
   "title": "launch hn versine yc f26  mcp to send and receive money"
+ },
+ "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai": {
+  "sent_at": "2026-12-03T08:20:11.345927+00:00",
+  "title": "how ramp builds with ai"
  },
  "https://openai.com/business/customer-stories/netomi-2026": {
   "sent_at": "2026-11-30T19:45:25.059925+00:00",
