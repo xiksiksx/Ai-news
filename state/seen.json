@@ -19,6 +19,10 @@
   "sent_at": "2026-12-03T08:20:11.345927+00:00",
   "title": "introducing molmoweb 2 advancing open visual web agents with reinforcement learning"
  },
+ "https://huggingface.co/blog/allenai/specter3": {
+  "sent_at": "2026-12-09T21:47:01.971257+00:00",
+  "title": "specter3 embeddings for scientific search and patent retrieval"
+ },
  "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": {
   "sent_at": "2026-11-26T17:21:37.263993+00:00",
   "title": "where scientists draw the line on ai agents"
@@ -26,6 +30,14 @@
  "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": {
   "sent_at": "2026-11-25T17:39:13.211140+00:00",
   "title": "an indic voice agent with cuga"
+ },
+ "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+  "sent_at": "2026-12-09T21:47:01.971257+00:00",
+  "title": "agents that wake up how cuga listens acts and reports back"
+ },
+ "https://huggingface.co/blog/recall-eval": {
+  "sent_at": "2026-12-09T21:47:01.971257+00:00",
+  "title": "can your agents memory find the answer introducing recalleval"
  },
  "https://huggingface.co/blog/training-swarms": {
   "sent_at": "2026-11-26T17:21:37.263993+00:00",
@@ -86,6 +98,10 @@
  "https://lennysnewsletter.com/p/community-wisdom-when-you-become": {
   "sent_at": "2026-11-15T14:21:00.720853+00:00",
   "title": "community wisdom when you become the bottleneck for your ai agents the pull framework for pms product growth vs growth marketing boosting feedback response rates and more"
+ },
+ "https://lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company": {
+  "sent_at": "2026-12-09T21:47:01.971257+00:00",
+  "title": "how metaview hit 90 ai adoption companywide  nick mayhew cto metaview"
  },
  "https://martinfowler.com/articles/data-contracts.html": {
   "sent_at": "2026-11-18T15:59:16.992633+00:00",
