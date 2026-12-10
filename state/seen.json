@@ -83,6 +83,10 @@
   "sent_at": "2026-11-20T15:46:45.618774+00:00",
   "title": "scaling linears gtm to 100m arr  cristina cordova coo"
  },
+ "https://latent.space/p/lovable": {
+  "sent_at": "2026-12-10T23:35:46.450629+00:00",
+  "title": "inside lovable engineering the 13b vibe coding machine  a latent space  syntaxfm special"
+ },
  "https://latent.space/p/time-travel": {
   "sent_at": "2026-12-08T19:07:23.343812+00:00",
   "title": "how web time travel helps posttrain models in forecasting"
@@ -178,6 +182,14 @@
  "https://simonwillison.net/2026/Dec/7/llm": {
   "sent_at": "2026-12-08T19:07:23.343812+00:00",
   "title": "the llm cli tool with reasoning openai endpoints and integration with datasette datasette advent day 7"
+ },
+ "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": {
+  "sent_at": "2026-12-10T23:35:46.450629+00:00",
+  "title": "datasettellamaservermac 111a0"
+ },
+ "https://simonwillison.net/2026/Dec/9/running-local-llms": {
+  "sent_at": "2026-12-10T23:35:46.450629+00:00",
+  "title": "running local llms like qwen inside datasette to analyze data and build custom apps advent day 9"
  },
  "https://simonwillison.net/2026/Nov/11/aws-emulator": {
   "sent_at": "2026-11-12T17:04:50.349671+00:00",
