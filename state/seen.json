@@ -151,6 +151,10 @@
   "sent_at": "2026-11-30T19:45:25.059925+00:00",
   "title": "netomi unlocks the agentic web for the enterprise"
  },
+ "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+  "sent_at": "2026-12-15T02:50:15.944285+00:00",
+  "title": "ollive ai keeps agents in check with the decisions api and codex"
+ },
  "https://openai.com/index/advancing-computer-use-for-healthcare-teams": {
   "sent_at": "2026-11-16T16:29:24.001066+00:00",
   "title": "advancing computeruse agents for healthcare teams"
@@ -186,6 +190,14 @@
  "https://simonwillison.net/2026/Dec/11/datasette-graphql": {
   "sent_at": "2026-12-12T22:45:31.381077+00:00",
   "title": "datasettegraphql 32a0"
+ },
+ "https://simonwillison.net/2026/Dec/13/shot-scraper-video": {
+  "sent_at": "2026-12-15T02:50:15.944285+00:00",
+  "title": "shotscraper video to help agents make videos of their work datasette advent day 13"
+ },
+ "https://simonwillison.net/2026/Dec/14/sarah-drasner": {
+  "sent_at": "2026-12-15T02:50:15.944285+00:00",
+  "title": "quoting sarah drasner"
  },
  "https://simonwillison.net/2026/Dec/4/november": {
   "sent_at": "2026-12-05T15:57:09.938042+00:00",
