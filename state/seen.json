@@ -71,6 +71,10 @@
   "sent_at": "2026-11-30T19:45:25.059925+00:00",
   "title": "how canva competes in the ai era models evals  mcp"
  },
+ "https://latent.space/p/harbor": {
+  "sent_at": "2026-12-16T02:40:23.329241+00:00",
+  "title": "how harbor became the standard for ai agent evals  alex shaw manifest"
+ },
  "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai": {
   "sent_at": "2026-11-27T16:59:58.232674+00:00",
   "title": "how clay builds gtm agents  jeff barg head of ai"
@@ -159,6 +163,10 @@
   "sent_at": "2026-11-16T16:29:24.001066+00:00",
   "title": "advancing computeruse agents for healthcare teams"
  },
+ "https://openai.com/index/enterprise-ai-in-2027": {
+  "sent_at": "2026-12-16T02:40:23.329241+00:00",
+  "title": "ai use is accelerating so is the gap between companies"
+ },
  "https://openai.com/index/how-we-measure-alignment": {
   "sent_at": "2026-12-04T15:24:16.476509+00:00",
   "title": "how we measure alignment"
@@ -198,6 +206,14 @@
  "https://simonwillison.net/2026/Dec/14/sarah-drasner": {
   "sent_at": "2026-12-15T02:50:15.944285+00:00",
   "title": "quoting sarah drasner"
+ },
+ "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": {
+  "sent_at": "2026-12-16T02:40:23.329241+00:00",
+  "title": "datasetteagentsandboxsprites 01a0"
+ },
+ "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": {
+  "sent_at": "2026-12-16T02:40:23.329241+00:00",
+  "title": "using fly sprites as a sandboxed code execution environment for datasette agent advent day 15"
  },
  "https://simonwillison.net/2026/Dec/4/november": {
   "sent_at": "2026-12-05T15:57:09.938042+00:00",
