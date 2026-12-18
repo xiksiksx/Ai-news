@@ -15,6 +15,10 @@
   "sent_at": "2026-11-13T14:57:03.058598+00:00",
   "title": "show hn agentrun  opensource selfimproving managed agents"
  },
+ "https://hamel.dev/blog/posts/benchmarks": {
+  "sent_at": "2026-12-18T13:26:05.871304+00:00",
+  "title": "lies damned lies and ai benchmarks"
+ },
  "https://huggingface.co/blog/allenai/dr-tulu2": {
   "sent_at": "2026-12-02T03:39:37.482037+00:00",
   "title": "introducing dr tulu 2 an open deep research agent trained in diverse simulated environments"
@@ -39,6 +43,10 @@
   "sent_at": "2026-12-09T21:47:01.971257+00:00",
   "title": "agents that wake up how cuga listens acts and reports back"
  },
+ "https://huggingface.co/blog/qwen4-harness-adapters": {
+  "sent_at": "2026-12-18T13:26:05.871304+00:00",
+  "title": "the finest qwen4 harness adapters a single lora adapter for efficient agentic coding at every reasoning level"
+ },
  "https://huggingface.co/blog/recall-eval": {
   "sent_at": "2026-12-09T21:47:01.971257+00:00",
   "title": "can your agents memory find the answer introducing recalleval"
@@ -46,6 +54,10 @@
  "https://huggingface.co/blog/training-swarms": {
   "sent_at": "2026-11-26T17:21:37.263993+00:00",
   "title": "swarms flocks gangs how to build train and evaluate multiagent systems"
+ },
+ "https://latent.space/p/ainews-claude-conjectures": {
+  "sent_at": "2026-12-18T13:26:05.871304+00:00",
+  "title": "ainews claude conjectures  up to 100m to test hypotheses from 23 million aigenerated leads"
  },
  "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": {
   "sent_at": "2026-12-17T13:49:46.587789+00:00",
@@ -95,6 +107,10 @@
   "sent_at": "2026-11-28T15:51:04.964828+00:00",
   "title": "inside the ai training data market  gabe greenberg g2i"
  },
+ "https://latent.space/p/langchain-agents": {
+  "sent_at": "2026-12-18T13:26:05.871304+00:00",
+  "title": "the state of agent engineering  harrison chase  julia schottenstein langchain"
+ },
  "https://latent.space/p/linear-scaling": {
   "sent_at": "2026-11-20T15:46:45.618774+00:00",
   "title": "scaling linears gtm to 100m arr  cristina cordova coo"
@@ -106,6 +122,10 @@
  "https://latent.space/p/time-travel": {
   "sent_at": "2026-12-08T19:07:23.343812+00:00",
   "title": "how web time travel helps posttrain models in forecasting"
+ },
+ "https://latent.space/p/top-5-ai-dev-trends-2026": {
+  "sent_at": "2026-12-18T13:26:05.871304+00:00",
+  "title": "top 5 ai software development trends of 2026"
  },
  "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant": {
   "sent_at": "2026-12-03T08:20:11.345927+00:00",
@@ -226,6 +246,14 @@
  "https://simonwillison.net/2026/Dec/16/datasette-enrichments": {
   "sent_at": "2026-12-17T13:49:46.587789+00:00",
   "title": "datasetteenrichments 07a0"
+ },
+ "https://simonwillison.net/2026/Dec/18/hang-xu": {
+  "sent_at": "2026-12-18T13:26:05.871304+00:00",
+  "title": "quoting hang xu"
+ },
+ "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": {
+  "sent_at": "2026-12-18T13:26:05.871304+00:00",
+  "title": "llmopenaiviacodex 01a1"
  },
  "https://simonwillison.net/2026/Dec/4/november": {
   "sent_at": "2026-12-05T15:57:09.938042+00:00",
