@@ -3,9 +3,17 @@
   "sent_at": "2026-12-11T23:57:20.379027+00:00",
   "title": "evolution strategies at scale llm finetuning beyond reinforcement learning"
  },
+ "https://commontraces.org/": {
+  "sent_at": "2026-12-22T14:39:45.573227+00:00",
+  "title": "upload your agent logs to accelerate opensource llm research"
+ },
  "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review": {
   "sent_at": "2026-11-18T15:59:16.992633+00:00",
   "title": "harvard researchers find ai coding agents shifted the bottleneck to code review"
+ },
+ "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": {
+  "sent_at": "2026-12-22T14:39:45.573227+00:00",
+  "title": "bringing realtime security oversight to ai agents"
  },
  "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
   "sent_at": "2026-11-23T18:47:02.608122+00:00",
@@ -43,6 +51,10 @@
   "sent_at": "2026-12-09T21:47:01.971257+00:00",
   "title": "agents that wake up how cuga listens acts and reports back"
  },
+ "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+  "sent_at": "2026-12-22T14:39:45.573227+00:00",
+  "title": "from prompt to action agentic control of microduck in isaac sim and jetson orin nano"
+ },
  "https://huggingface.co/blog/qwen4-harness-adapters": {
   "sent_at": "2026-12-18T13:26:05.871304+00:00",
   "title": "the finest qwen4 harness adapters a single lora adapter for efficient agentic coding at every reasoning level"
@@ -62,6 +74,10 @@
  "https://latent.space/p/ainews-claude-conjectures": {
   "sent_at": "2026-12-18T13:26:05.871304+00:00",
   "title": "ainews claude conjectures  up to 100m to test hypotheses from 23 million aigenerated leads"
+ },
+ "https://latent.space/p/ainews-claude-opus-sonnet-5-6": {
+  "sent_at": "2026-12-22T14:39:45.573227+00:00",
+  "title": "ainews claude opus 56 and sonnet 56 deliver sota llm and 10x drop in cost of intelligence amid declaude controversy"
  },
  "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": {
   "sent_at": "2026-12-17T13:49:46.587789+00:00",
@@ -106,6 +122,10 @@
  "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai": {
   "sent_at": "2026-11-27T16:59:58.232674+00:00",
   "title": "how clay builds gtm agents  jeff barg head of ai"
+ },
+ "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator": {
+  "sent_at": "2026-12-22T14:39:45.573227+00:00",
+  "title": "how y combinator reinvented itself for ai  jared friedman y combinator"
  },
  "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly": {
   "sent_at": "2026-12-05T15:57:09.938042+00:00",
@@ -274,6 +294,10 @@
  "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": {
   "sent_at": "2026-12-18T13:26:05.871304+00:00",
   "title": "llmopenaiviacodex 01a1"
+ },
+ "https://simonwillison.net/2026/Dec/21/artificial-analysis": {
+  "sent_at": "2026-12-22T14:39:45.573227+00:00",
+  "title": "quoting artificial analysis"
  },
  "https://simonwillison.net/2026/Dec/4/november": {
   "sent_at": "2026-12-05T15:57:09.938042+00:00",
