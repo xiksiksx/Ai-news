@@ -207,6 +207,10 @@
   "sent_at": "2026-11-25T17:39:13.211140+00:00",
   "title": "launch hn versine yc f26  mcp to send and receive money"
  },
+ "https://news.ycombinator.com/item?id=51020354": {
+  "sent_at": "2026-12-23T14:25:13.647155+00:00",
+  "title": "ask hn will ai safety and guardrails ultimately lead us to a dystopia"
+ },
  "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones": {
   "sent_at": "2026-12-16T17:37:59.347505+00:00",
   "title": "building ai agents with angie jones"
@@ -298,6 +302,14 @@
  "https://simonwillison.net/2026/Dec/21/artificial-analysis": {
   "sent_at": "2026-12-22T14:39:45.573227+00:00",
   "title": "quoting artificial analysis"
+ },
+ "https://simonwillison.net/2026/Dec/22/llm-anthropic": {
+  "sent_at": "2026-12-23T14:25:13.647155+00:00",
+  "title": "llmanthropic 032"
+ },
+ "https://simonwillison.net/2026/Dec/23/boris-cherny": {
+  "sent_at": "2026-12-23T14:25:13.647155+00:00",
+  "title": "quoting boris cherny"
  },
  "https://simonwillison.net/2026/Dec/4/november": {
   "sent_at": "2026-12-05T15:57:09.938042+00:00",
