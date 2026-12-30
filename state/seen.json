@@ -23,6 +23,10 @@
   "sent_at": "2026-11-13T14:57:03.058598+00:00",
   "title": "show hn agentrun  opensource selfimproving managed agents"
  },
+ "https://github.com/colombo-77/trapman": {
+  "sent_at": "2026-12-30T14:43:58.511333+00:00",
+  "title": "show hn trapman  endless honeypot maze for ai attack agents like artex"
+ },
  "https://hamel.dev/blog/posts/benchmarks": {
   "sent_at": "2026-12-18T13:26:05.871304+00:00",
   "title": "lies damned lies and ai benchmarks"
@@ -86,6 +90,10 @@
  "https://latent.space/p/ainews-claude-opus-sonnet-5-6": {
   "sent_at": "2026-12-22T14:39:45.573227+00:00",
   "title": "ainews claude opus 56 and sonnet 56 deliver sota llm and 10x drop in cost of intelligence amid declaude controversy"
+ },
+ "https://latent.space/p/ainews-gemini-4-breach": {
+  "sent_at": "2026-12-30T14:43:58.511333+00:00",
+  "title": "ainews ai engineer europe the major themes of 2027"
  },
  "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity": {
   "sent_at": "2026-12-17T13:49:46.587789+00:00",
@@ -342,6 +350,10 @@
  "https://simonwillison.net/2026/Dec/27/hn-51072289": {
   "sent_at": "2026-12-27T14:01:29.695213+00:00",
   "title": "you cant force people to fix things an interview with colin percival"
+ },
+ "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": {
+  "sent_at": "2026-12-30T14:43:58.511333+00:00",
+  "title": "datasette video advent calendar retrospective"
  },
  "https://simonwillison.net/2026/Dec/4/november": {
   "sent_at": "2026-12-05T15:57:09.938042+00:00",
